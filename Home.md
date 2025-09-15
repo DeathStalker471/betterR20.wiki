@@ -23,8 +23,7 @@ The `better20 script` has been updated and no longer requires the [VTTES](https:
 
 Regardless of the ruleset you choose, the `better20` script is **only** compatible with the [*D&D 5E by Roll20 sheet*](https://wiki.roll20.net/images/f/f0/5E_OGL_Sheet_Core_v2.6.png). It is important to note that Better20 functions independently from Roll20's Charactermancer; you will need to edit your character sheets manually.
 
-**Note:** As of April 26th, the 2014 scripts have been experiencing some issues. The 2024 scripts contain content for both 2014 and 2024, so they can be used as an alternative, though you may notice more clutter.
-
+**Note:** The only differences between the 2014 and 2024 scripts is that the 2024 script contains the 2024 content. It still only currently works with the 2014 sheet.
 ---
 
 ### **Jumpgate (Experimental)**
