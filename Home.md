@@ -37,8 +37,8 @@ For those who wish to use VTTES, an experimental fork with potential Jumpgate co
 #### **Better20 Scripts for Jumpgate**
 These are experimental versions of the `better20` script with reduced functionality that **may** work in Jumpgate:
 
-*   **Jumpgate 2014:** [Install Script](https://github.com/DeathStalker471/betterR20/raw/refs/heads/Jumpgate-Importer/dist/betteR20-5et2014.user.js)
-*   **Jumpgate 2024:** [Install Script](https://github.com/DeathStalker471/betterR20/raw/refs/heads/Jumpgate-Importer/dist/betteR20-5etools.user.js)
+*   **Jumpgate 2014:** [Install Script](https://github.com/DeathStalker471/betterR20/releases/latest/download/betteR20-5et2014.user.js)
+*   **Jumpgate 2024:** [Install Script](https://github.com/DeathStalker471/betterR20/releases/latest/download/betteR20-5etools.user.js)
 
 **Note:** The Jumpgate versions may display an error message but could still be functional.
 
