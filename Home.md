@@ -42,6 +42,11 @@ These are experimental versions of the `better20` script with reduced functional
 
 **Note:** The Jumpgate versions may display an error message but could still be functional.
 
+#### **Charactermancer Builder (addon)**
+This is an experimental script which build 5etools data into the Charactermancer, it works with 2024 sheets in Jumpgate:
+
+*   **2024:** [Install Script](https://github.com/DeathStalker471/betterR20/releases/latest/download/betteR20-charactermancer.user.js)
+
 ---
 
 ### **Reporting Issues**
