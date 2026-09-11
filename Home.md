@@ -1,71 +1,128 @@
-### **Better20 Script Installation Guide**
+# Better20 Script Installation Guide
 
-The `better20 script` has been updated and no longer requires the [VTTES](https://justas-d.github.io/roll20-enhancement-suite/) browser extension, which is not currently in active development.
+The `better20` script no longer requires the [VTTES](https://justas-d.github.io/roll20-enhancement-suite/) browser extension. Better20 can now run directly through Tampermonkey and supports modern Roll20 Jumpgate games.
 
-#### **Installation Steps**
+## Installation
 
-1.  **Install Tampermonkey:** Before installing the `better20` script, you must have the `Tampermonkey` extension for your browser:
-    *   **Chrome:** [Install Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
-    *   **Firefox:** [Install Tampermonkey](https://addons.mozilla.org/firefox/addon/tampermonkey/)
+### 1. Install Tampermonkey
 
-2.  **Enable User Scripts (Chrome Only):** If you are using Chrome, you need to enable the "Allow User Scripts" settings, which are required for user scripts to function correctly.
-    *   Right-click the Tampermonkey extension icon and select "Manage Extension".
-    *   In the extension details, locate and enable Allow User Scripts.
-    *   For more details, you can refer to the [Tampermonkey FAQ](https://www.tampermonkey.net/faq.php?locale=en#Q209).
+Before installing Better20, you must have the `Tampermonkey` browser extension installed:
 
-3.  **Install the Better20 Script:** Once Tampermonkey is set up, select the script version that corresponds to the ruleset you are using:
-    *   **2014 Ruleset:** [Install Script](https://raw.githubusercontent.com/DeathStalker471/betterR20/refs/heads/dev-beta-death/dist/betteR20-5et2014.user.js)
-    *   **2024 Ruleset:** [Install Script](https://raw.githubusercontent.com/DeathStalker471/betterR20/refs/heads/dev-beta-death/dist/betteR20-5etools.user.js)
+- **Chrome:** [Install Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+- **Firefox:** [Install Tampermonkey](https://addons.mozilla.org/firefox/addon/tampermonkey/)
 
-**Important:** You can have multiple scripts installed, but only one can be active at a time.
+### 2. Enable User Scripts — Chrome Only
 
-#### **Compatibility**
+Chrome requires an additional setting before Tampermonkey user scripts can run correctly.
 
-Regardless of the ruleset you choose, the `better20` script is **only** compatible with the [*D&D 5E by Roll20 sheet*](https://wiki.roll20.net/images/f/f0/5E_OGL_Sheet_Core_v2.6.png). It is important to note that Better20 functions independently from Roll20's Charactermancer; you will need to edit your character sheets manually.
+1. Right-click the Tampermonkey extension icon.
+2. Select **Manage Extension**.
+3. Locate and enable **Allow User Scripts**.
 
-**Note:** The only differences between the 2014 and 2024 scripts is that the 2024 script contains the 2024 content. It still only currently works with the 2014 sheet.
----
+For additional information, see the [Tampermonkey FAQ](https://www.tampermonkey.net/faq.php?locale=en#Q209).
 
-### **Jumpgate (Experimental)**
+### 3. Install Better20
 
-The standard `better20` scripts and the original `VTTES` extension **will not work** in Jumpgate games. The following are experimental tools that may work in Jumpgate.
+Choose the Better20 version that corresponds to the content/ruleset you want to use:
 
-#### **VTTES Fork for Jumpgate**
-For those who wish to use VTTES, an experimental fork with potential Jumpgate compatibility is available.
-*   **VTTES Jumpgate Fork:** [Install from GitHub](https://github.com/DeathStalker471/roll20-enhancement-suite)
+- **2014:** [Install Better20 2014](https://github.com/DeathStalker471/betterR20/releases/latest/download/betteR20-5et2014.user.js)
+- **2024:** [Install Better20 2024](https://github.com/DeathStalker471/betterR20/releases/latest/download/betteR20-5etools.user.js)
 
-#### **Better20 Scripts for Jumpgate**
-These are experimental versions of the `better20` script with reduced functionality that **may** work in Jumpgate:
+> **Important:** You may have multiple Better20 scripts installed in Tampermonkey, but **only one Better20 ruleset script should be enabled at a time**.
 
-*   **Jumpgate 2014:** [Install Script](https://github.com/DeathStalker471/betterR20/releases/latest/download/betteR20-5et2014.user.js)
-*   **Jumpgate 2024:** [Install Script](https://github.com/DeathStalker471/betterR20/releases/latest/download/betteR20-5etools.user.js)
+### 2014 vs. 2024
 
-**Note:** The Jumpgate versions may display an error message but could still be functional.
+The two versions primarily differ in the game content they provide:
 
-#### **Charactermancer Builder (addon)**
-This is an experimental script which build 5etools data into the Charactermancer, it works with 2024 sheets in Jumpgate:
+- **Better20 2014** contains content through the **2014 ruleset / 2014 Player's Handbook era**.
+- **Better20 2024** contains the newer **2024 ruleset content as well as the currently supported/up-to-date 5etools content**.
 
-*   **2024:** [Install Script](https://github.com/DeathStalker471/betterR20/releases/latest/download/betteR20-charactermancer.user.js)
+Unlike older versions of Better20, the current builds support both the **2014 D&D 5E by Roll20 character sheet** and the newer **2024 D&D character sheet**, where supported.
 
 ---
 
-### **Reporting Issues**
+## Charactermancer Support
 
-If you encounter a bug with the Better20 scripts, please use the following template to report it in the `#better20` channel. This will help us diagnose the problem more effectively.
+Better20 also provides an optional Charactermancer addon for the **2024 Roll20 character sheet**.
 
-```
-**ISSUE**: 
+The addon integrates 5etools data into Roll20's 2024 Charactermancer, allowing supported Better20 content to be selected and imported through the character-building interface.
+
+- **2024 Charactermancer Addon:** [Install Script](https://github.com/DeathStalker471/betterR20/releases/latest/download/betteR20-charactermancer.user.js)
+
+> **Important:** The Charactermancer addon requires the **current Better20 build** and **does not work with the Legacy Better20 scripts**.
+
+---
+
+## Compatibility
+
+The current Better20 builds support Roll20's modern **Jumpgate** environment and work with both generations of Roll20's D&D 5E character sheets:
+
+- **D&D 5E by Roll20 — 2014 sheet**
+- **D&D 5E — 2024 sheet**
+
+Functionality can differ depending on the sheet and ruleset being used.
+
+The **2024 Charactermancer** can also be extended using the optional Better20 Charactermancer addon, which injects supported 5etools content into the character builder.
+
+The older 2014-style character sheet continues to use Better20's traditional sheet-management and import functionality.
+
+---
+
+# Legacy Better20
+
+The following Better20 versions are the older, pre-Jumpgate builds.
+
+They remain available for users running compatible legacy Roll20 games, but they **do not support Jumpgate** and should not normally be used for new games.
+
+- **Legacy 2014:** [Install Script](https://raw.githubusercontent.com/DeathStalker471/betterR20/refs/heads/dev-beta-death/dist/betteR20-5et2014.user.js)
+- **Legacy 2024 Content:** [Install Script](https://raw.githubusercontent.com/DeathStalker471/betterR20/refs/heads/dev-beta-death/dist/betteR20-5etools.user.js)
+
+The Legacy 2024-content script provides newer game content but still uses the older Better20 architecture and character-sheet integration.
+
+> **Important:** The Better20 Charactermancer addon is **not compatible with the Legacy versions**.
+
+---
+
+## Optional VTTES Extension
+
+Better20 no longer requires VTTES.
+
+For users who still want VTTES functionality, a maintained fork with Jumpgate-related compatibility work is available:
+
+- **VTTES Fork:** [Install from GitHub](https://github.com/DeathStalker471/roll20-enhancement-suite)
+
+VTTES is separate from Better20 and is not required to install or use the current Better20 scripts.
+
+---
+
+# Reporting Issues
+
+If you encounter a bug with Better20, please use the following template when reporting it in the `#better20` channel. Providing complete information makes reproducing and diagnosing issues significantly easier.
+
+```text
+**ISSUE**:
 A brief summary of the issue.
 
-**STEPS**: 
+**STEPS**:
 Provide detailed and reliable reproduction steps that consistently generate the issue.
 
-**BROWSER**: 
-Specify the browser and its version you are using (e.g., Chrome Version 128.0.6613.84, Firefox 129.0).
+**BROWSER**:
+Specify the browser and its version you are using
+(e.g., Chrome Version 128.0.6613.84, Firefox 129.0).
 
-**EXTENSION(S)**: 
+**EXTENSION(S)**:
 List all browser extensions you have active when the error occurs.
 
-**CONSOLE**: 
-Attach screenshots of any error messages from the browser's console. You can typically open the console by pressing F12 and navigating to the "Console" tab.
+**CONSOLE**:
+Attach screenshots of any relevant error messages from the browser's console.
+You can typically open the console by pressing F12 and navigating to the
+"Console" tab.
 ```
+
+When reporting an issue, please also mention whether you are using:
+
+- Better20 **2014 or 2024**
+- The **current or Legacy** build
+- The **2014 or 2024 Roll20 character sheet**
+- The **Charactermancer addon**
+- A **Jumpgate** or legacy Roll20 game
